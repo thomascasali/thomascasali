@@ -30,6 +30,7 @@ Every presentation opens from its title; all in Italian unless marked. Ogni pres
 | [AI Tools per l'Organizzazione scolastica](https://thomascasali.github.io/corso-ia-scuola-slide/) | Corso per il personale della scuola: quattro laboratori e una lezione su come sono fatti questi sistemi | [repo](https://github.com/thomascasali/corso-ia-scuola-slide) |
 | [Coding agentico](https://thomascasali.github.io/corso-coding-agentico-slide/) | Corso per i docenti di informatica, in preparazione | [repo](https://github.com/thomascasali/corso-coding-agentico-slide) |
 | [Google Workspace for Education](https://thomascasali.github.io/google-workspace-slides/) | Corso per i docenti | [repo](https://github.com/thomascasali/google-workspace-slides) |
+| [LLM locali: un'IA sul tuo computer](https://thomascasali.github.io/llm-locali-slide/) | Modelli di IA che girano su un Mac mini messi alla prova su compiti di scuola: punteggi, tempi e cosa è andato storto | [repo](https://github.com/thomascasali/llm-locali-slide) |
 
 ### Progetti
 
