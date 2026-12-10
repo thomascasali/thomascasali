@@ -21,7 +21,8 @@ Every presentation opens from its title; all in Italian unless marked. Ogni pres
 | [Crittografia: cifrari classici, DES e RSA](https://thomascasali.github.io/presentazione-des-rsa/) | Per la quinta, con simulatori, giochi e laboratori PHP | [repo](https://github.com/thomascasali/presentazione-des-rsa) |
 | [RSA](https://thomascasali.github.io/rsa-slides/) | Crittografia a chiave asimmetrica, con un esempio svolto | [repo](https://github.com/thomascasali/rsa-slides) |
 | [Programmazione a oggetti](https://thomascasali.github.io/presentazione-oop/) | C# e UML | [repo](https://github.com/thomascasali/presentazione-oop) |
-| [SQLite](https://thomascasali.github.io/dispensa-sqlite/) | Dispensa interattiva per Basi di Dati | [repo](https://github.com/thomascasali/dispensa-sqlite) |
+| [Basi di dati: teoria e progettazione](https://thomascasali.github.io/dispensa-dbms/) | Dispensa per la quinta: modello E/R, schema logico, normalizzazione, con esercizi e tracce d'esame | [repo](https://github.com/thomascasali/dispensa-dbms) |
+| [SQL con SQLite](https://thomascasali.github.io/dispensa-sqlite/) | Dispensa interattiva per Basi di Dati, con laboratorio nel browser | [repo](https://github.com/thomascasali/dispensa-sqlite) |
 
 ### Corsi per docenti e personale della scuola
 
@@ -60,6 +61,7 @@ Most of these repositories are private; the links go to the live sites.
 
 | Project | What it does |
 |---|---|
+| [DBcampus](https://dbcampus.com) | Database design in the browser for students: draw the E/R diagram, turn it into tables, generate the SQL and sample data, then run queries on it. Free, works without an account; goes with the two database course packs above |
 | Resource booking | Teachers book labs and shared equipment; in daily use since October 2026 |
 | School trips portal | A trip from the teacher's proposal to the head's approval, with families and agencies in the loop by email; in testing with real cases |
 | Work-based learning portal | Placements of students in companies: agreements, tutors, hours, documents; in testing |
@@ -70,6 +72,7 @@ Most of these repositories are private; the links go to the live sites.
 | Project | What it does |
 |---|---|
 | [TeamToDo](https://teamtodo.work) | Task management for teams, my first published Flutter app: [App Store](https://apps.apple.com/it/app/teamtodo/id6759438222), [Play Store](https://play.google.com/store/apps/details?id=work.teamtodo.app), [web](https://app.teamtodo.work) |
+| [TeloComando](https://telocomando.it) | Full remote control of Android phones from a browser or an iPhone, with no cable, root or VPN |
 | [Fichess](https://github.com/thomascasali/fichess) | Unofficial mobile client for FICS, the Free Internet Chess Server |
 | [maraffaonline.it](https://maraffaonline.it) | Multiplayer card games in the browser, with ELO rankings |
 | SportCenter Live | Live streaming of sports events from the venue (Flutter + RTMP) |
@@ -97,8 +100,8 @@ Insegno informatica in un istituto tecnico (Sistemi e Reti, TPSIT, GPOI) e nel t
 Le tabelle in inglese qui sopra valgono anche per la versione italiana. In breve:
 
 - **Sport**: la piattaforma dell'Associazione Italiana Beach Volley Club e le sue Club Series, l'ecosistema di BeachArena con il controllo accessi a RFID, la gestione di un centro sportivo, le prenotazioni online per più centri, i tornei su tornei.app e fivbeach.com.
-- **Scuola**: tre portali per l'istituto in cui insegno. La prenotazione di laboratori e attrezzature è in uso da ottobre 2026; i viaggi d'istruzione e la formazione scuola-lavoro sono in collaudo con pratiche vere. C'è anche un assistente che risponde sulle circolari via Telegram.
-- **App**: TeamToDo su App Store e Play Store, Fichess per gli scacchi, MaraffaOnline, SportCenter Live.
+- **Scuola**: [DBcampus](https://dbcampus.com), dove gli studenti progettano una base di dati nel browser, dal diagramma E/R alle query, gratis e anche senza account; e tre portali per l'istituto in cui insegno. La prenotazione di laboratori e attrezzature è in uso da ottobre 2026; i viaggi d'istruzione e la formazione scuola-lavoro sono in collaudo con pratiche vere. C'è anche un assistente che risponde sulle circolari via Telegram.
+- **App**: TeamToDo su App Store e Play Store, [TeloComando](https://telocomando.it) per comandare a distanza un telefono Android dal browser o da iPhone, Fichess per gli scacchi, MaraffaOnline, SportCenter Live.
 - **Slide**: tutte le presentazioni pubbliche sono in cima alla pagina, divise in corsi ITTS, corsi per docenti e personale, progetti.
 - **Open source**: [Memoteca](https://github.com/thomascasali/memoteca), il sistema con cui le cose imparate su un progetto restano disponibili per gli altri. Documentazione in italiano e in inglese.
 
