@@ -4,6 +4,24 @@ I teach computer science at a technical high school in Italy and write software 
 
 [🇮🇹 Versione italiana più sotto](#-versione-italiana)
 
+## Memoteca: plugin for Claude Code
+
+<a href="https://github.com/thomascasali/memoteca"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thomascasali/memoteca/main/assets/memoteca-dark.svg">
+  <img src="https://raw.githubusercontent.com/thomascasali/memoteca/main/assets/memoteca-light.svg" alt="Memoteca" height="48">
+</picture></a>
+
+Subagents, skills and commands so that what you learn on one project stays available to the others. To install it, type these two commands in Claude Code, then restart it:
+
+```
+/plugin marketplace add thomascasali/memoteca
+```
+```
+/plugin install memoteca@memoteca
+```
+
+[Repository and guide](https://github.com/thomascasali/memoteca) · [Slides](https://thomascasali.github.io/presentazione-memoteca/?lang=en)
+
 ## Slide
 
 Every presentation opens from its title; all in Italian unless marked. Ogni presentazione si apre dal titolo.
@@ -39,7 +57,7 @@ Every presentation opens from its title; all in Italian unless marked. Ogni pres
 |---|---|---|
 | [Vollytics, il viaggio](https://thomascasali.github.io/vollytics-il-viaggio/) | Come nasce un progetto di IA, dal video di una partita al riconoscimento di giocatori, palla e punteggio. Per le quinte, errori compresi | [repo](https://github.com/thomascasali/vollytics-il-viaggio) |
 | [BeachArena RFID](https://thomascasali.github.io/beacharena-rfid-case-study/) | Caso di studio IoT: controllo accessi in spiaggia con ESP32, Laravel e un bot Telegram | [repo](https://github.com/thomascasali/beacharena-rfid-case-study) |
-| [Memoteca](https://thomascasali.github.io/presentazione-memoteca/) | Come porto quello che imparo su un progetto negli altri, lavorando con Claude Code (IT/EN) | [repo](https://github.com/thomascasali/presentazione-memoteca) |
+| [Memoteca (slide)](https://thomascasali.github.io/presentazione-memoteca/) | Come porto quello che imparo su un progetto negli altri, lavorando con Claude Code (IT/EN) | [repo](https://github.com/thomascasali/presentazione-memoteca) |
 
 ## In production
 
@@ -96,6 +114,24 @@ Cesenatico, Italy · casali.thomas@gmail.com · [LinkedIn](https://www.linkedin.
 # 🇮🇹 Versione italiana
 
 Insegno informatica in un istituto tecnico (Sistemi e Reti, TPSIT, GPOI) e nel tempo libero sviluppo software per lo sport e per la scuola, quasi sempre da solo. Alleno e organizzo beach volley, per questo metà dei progetti ha a che fare con la sabbia. Lavoro con agenti di programmazione, soprattutto Claude Code.
+
+## Memoteca: plugin per Claude Code
+
+<a href="https://github.com/thomascasali/memoteca"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thomascasali/memoteca/main/assets/memoteca-dark.svg">
+  <img src="https://raw.githubusercontent.com/thomascasali/memoteca/main/assets/memoteca-light.svg" alt="Memoteca" height="48">
+</picture></a>
+
+Subagent, skill e comandi perché quello che impari su un progetto resti disponibile per gli altri. Per installarlo scrivi in Claude Code questi due comandi, poi riavvialo:
+
+```
+/plugin marketplace add thomascasali/memoteca
+```
+```
+/plugin install memoteca@memoteca
+```
+
+[Repository e guida](https://github.com/thomascasali/memoteca) · [Slide](https://thomascasali.github.io/presentazione-memoteca/)
 
 Le tabelle in inglese qui sopra valgono anche per la versione italiana. In breve:
 
